@@ -1,136 +1,112 @@
-<h1 align="center">Hi 👋, I'm Bhumika Rai</h1>
-<h3 align="center">Software Developer | Machine Learning & Backend Enthusiast</h3>
+<h1 align="center">Hi 👋, I'm Bhumika Rai</h1> <h3 align="center">Trainee AI/ML Developer | GenAI & Backend Enthusiast</h3> <p align="center"> Passionate about building AI applications, reliable backend systems, and solving real-world problems using technology. </p>
+🎓 Education
 
-<p align="center">
-  Passionate about building intelligent systems, scalable backend architectures, 
-  and solving real-world problems using technology.
-</p>
+🎓 Bachelor of Technology in Computer Science, Chandigarh Group of Colleges, Landran (2021 – 2025)
+📊 CGPA: 8.17
 
----
+👩‍💻 Professional Summary
 
-## 🎓 Education
-🎓 Bachelor of Technology in Computer Science  
-📊 CGPA: 8.17  
-
----
-
-## 👩‍💻 Professional Summary
-
-I am a Computer Science graduate with hands-on experience in Machine Learning, 
-Backend Development, and Web Technologies.  
-
-Through internships and personal projects, I have built end-to-end systems 
-ranging from AI-driven prediction models to scalable RESTful backend applications.
+I am a Computer Science graduate working as a Trainee AI/ML Developer at i2k2 Networks, with hands-on experience in RAG, LangGraph, Machine Learning and Backend Development.
 
 I enjoy:
-- Designing efficient backend systems  
-- Implementing ML models from scratch  
-- Working with databases & APIs  
-- Continuously improving problem-solving skills  
 
----
+Building LLM applications and agent workflows
+Implementing ML pipelines
+Designing backend APIs and working with databases
+Sharing ideas and continuously improving problem-solving skills
+🧠 Areas of Interest
+Generative AI, RAG & Multi-Agent Systems
+Machine Learning & Deep Learning
+Backend Development
+Data Structures & Algorithms
+System Design Basics
+🛠️ Technical Skills
+💻 Programming Languages
 
-## 🧠 Areas of Interest
-- Machine Learning & Deep Learning  
-- Backend Development (Spring Boot, APIs)  
-- Data Structures & Algorithms  
-- System Design Basics  
-- Full Stack Web Development  
+Python | Java | C++ | JavaScript | SQL | HTML | CSS
 
----
+🤖 AI/ML
 
-## 🛠️ Technical Skills
+LangChain | LangGraph | RAG | ChromaDB | Qdrant | Scikit-learn | TensorFlow
 
-### 💻 Programming Languages
-Python | Java | C++ | JavaScript | SQL | HTML | CSS  
+⚙️ Frameworks & Tools
 
-### ⚙️ Frameworks & Tools
-Spring Boot | ReactJS | Streamlit | FastAPI  
-MySQL | Git | GitHub | Postman | Maven | Jupyter  
+FastAPI | Flask | Spring Boot | ReactJS | Streamlit
+MySQL | DynamoDB | AWS | Git | GitHub | Postman | Maven | Jupyter
 
-### 📚 Libraries & Technologies
-Pandas | NumPy | Scikit-learn | TensorFlow  
-Matplotlib | yFinance  
+📚 Libraries
 
----
+Pandas | NumPy | Matplotlib | yFinance | boto3
 
-## 💼 Internship Experience
+💼 Experience
+🚀 Trainee AI/ML Developer, i2k2 Networks (April 2026 – Present)
+Contribute to production AI/ML and client projects
+Work on RAG and LangGraph-based applications
+Build ML pipelines and Python backends with AWS services
+🤖 AI/ML Python Intern, ThinkNEXT Technologies (Jan – June 2025)
+Built a "SONAR Rock vs Mine Prediction" model
+Performed data preprocessing and feature engineering
+Trained and evaluated ML models using Scikit-learn & TensorFlow
+🚀 Featured Projects
+🎫 AI Ops Ticket Orchestrator
 
-### 🤖 AI/ML Python Intern
-Worked on supervised learning models and real-world ML problem solving.  
-- Built "SONAR Rock vs Mine Prediction" model  
-- Performed data preprocessing and feature engineering  
-- Trained and evaluated ML models using Scikit-learn & TensorFlow  
-- Gained experience in model performance optimization  
+A human-in-the-loop system for technical support emails.
 
-### 🌐 Web Development Trainee
-- Built responsive front-end components using HTML, CSS, ReactJS  
-- Integrated frontend with backend services  
-- Improved understanding of UI/UX and performance optimization  
+✔ Turns emails into tickets and drafts replies
+✔ Uses RAG with web search as a fallback
+✔ Checks drafts with a validation agent
+✔ Sends replies only after human approval
 
----
+Tech Stack: Python, FastAPI, LangGraph, ChromaDB, DynamoDB
 
-## 🚀 Featured Projects
+📊 Walmart Sales Forecasting
 
-### 📈 Stokify AI – AI-Powered Stock Advisor
-An intelligent stock forecasting system using LSTM neural networks.  
+Weekly retail sales forecasting using Random Forest.
 
-✔ Implemented time-series forecasting  
-✔ Integrated technical indicators (RSI, MACD)  
-✔ Applied sentiment analysis techniques  
-✔ Built interactive Streamlit dashboard  
-✔ Executed complete ML pipeline (data → training → tuning → evaluation)  
+✔ Engineered features from sales, store and promotion data
+✔ Tuned and evaluated the model
+✔ Served predictions through FastAPI
 
-Tech Stack: Python, TensorFlow, Scikit-learn, Streamlit  
+Tech Stack: Python, Scikit-learn, Pandas, NumPy, FastAPI
 
----
+📈 Stokify AI – AI-Powered Stock Advisor
 
-### 💰 SpendWise – Personal Expense Tracker
-A database-driven expense management system.  
+Stock forecasting system using LSTM neural networks.
 
-✔ Implemented CRUD operations  
-✔ Connected Python with MySQL  
-✔ Generated monthly financial summaries  
-✔ Applied input validation & exception handling  
+✔ Time-series forecasting with technical indicators (RSI, MACD)
+✔ Sentiment analysis
+✔ Interactive Streamlit dashboard
 
-Tech Stack: Python, MySQL  
+Tech Stack: Python, TensorFlow, Scikit-learn, Streamlit
 
----
+🛒 VendorHub – Multi-Vendor E-commerce Backend
 
-### 🛒 VendorHub – Multi-Vendor E-commerce Backend
-A scalable backend application using Spring Boot.  
+✔ RESTful APIs with authentication
+✔ MySQL integration using Spring Data JPA
 
-✔ Designed RESTful APIs  
-✔ Implemented authentication & secure workflows  
-✔ Integrated MySQL using Spring Data JPA  
-✔ Tested APIs using Postman  
+Tech Stack: Java, Spring Boot, MySQL
 
-Tech Stack: Java, Spring Boot, MySQL  
+💰 SpendWise – Personal Expense Tracker
 
----
+✔ CRUD operations and monthly financial summaries
+✔ Input validation and exception handling
 
-## 📊 Currently Working On
-- Strengthening DSA & competitive coding  
-- Improving backend architecture knowledge  
-- Enhancing ML model deployment skills  
+Tech Stack: Python, MySQL
 
----
+📊 Currently Working On
+Strengthening DSA
+Improving backend architecture knowledge
+Enhancing ML model deployment skills
+🎯 Career Goal
 
-## 🎯 Career Goal
-To work as a Software Developer where I can apply my technical knowledge, 
-contribute to impactful projects, and continuously grow as an engineer.
+To grow as an AI/ML Engineer, building useful and reliable applications and contributing to impactful projects.
 
----
+📫 Connect With Me
 
-## 📫 Connect With Me
+📧 Email: bhumikarai4966@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/bhumika-rai-a69125311
+💻 GitHub: github.com/bhumika66
 
-📧 Email: bhumikarai4966@gmail.com  
-🔗 LinkedIn: www.linkedin.com/in/bhumika-rai-a69125311  
-💻 GitHub: github.com/bhumika66  
+📊 GitHub Stats
 
----
-
-## 📊 GitHub Stats
-
-![Bhumika's GitHub stats](https://github-readme-stats.vercel.app/api?username=bhumika66&show_icons=true&theme=tokyonight)
-
+Show Image
